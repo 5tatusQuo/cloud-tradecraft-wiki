@@ -1,0 +1,145 @@
+sources:
+- id: microsoft-consent-phishing
+  title: Consent phishing guidance for Microsoft cloud apps
+  url: https://learn.microsoft.com/en-us/defender-office-365/detect-and-remediate-illicit-consent-grants
+  source_type: documentation
+  trust_tier: primary
+  tags:
+  - consent-phishing
+  - oauth
+  - azure
+  status: approved
+  revisions:
+  - source_id: microsoft-consent-phishing
+    revision_id: microsoft-consent-phishing-d768d1edd549
+    url: https://learn.microsoft.com/en-us/defender-office-365/detect-and-remediate-illicit-consent-grants
+    title: Consent phishing guidance for Microsoft cloud apps
+    content_hash: d768d1edd54972196c9bbfdf01795cd28cd22da7e0488066018098b51d34ef24
+    retrieved_at: '2026-04-28T07:37:11Z'
+    tags:
+    - consent-phishing
+    - oauth
+    - azure
+    path: data/normalized/microsoft-consent-phishing/microsoft-consent-phishing-d768d1edd549.md
+- id: src-ef4c197e28dc
+  title: Detecting and mitigating a multi-stage AiTM phishing and BEC campaign | Microsoft
+    Security Blog
+  url: https://www.microsoft.com/en-us/security/blog/2023/06/08/detecting-and-mitigating-a-multi-stage-aitm-phishing-and-bec-campaign/
+  source_type: web
+  trust_tier: primary
+  tags:
+  - aitm
+  - phishing
+  - token-theft
+  - m365
+  status: approved
+  revisions:
+  - source_id: src-ef4c197e28dc
+    revision_id: src-ef4c197e28dc-646d10310fe7
+    url: https://www.microsoft.com/en-us/security/blog/2023/06/08/detecting-and-mitigating-a-multi-stage-aitm-phishing-and-bec-campaign/
+    title: Detecting and mitigating a multi-stage AiTM phishing and BEC campaign |
+      Microsoft Security Blog
+    content_hash: 646d10310fe7012adad5eb851e3a723f3d59b3dbcc68fa2b3f118db58cf28d43
+    retrieved_at: '2026-04-28T07:44:58Z'
+    tags:
+    - aitm
+    - phishing
+    - token-theft
+    - m365
+    path: data/normalized/src-ef4c197e28dc/src-ef4c197e28dc-646d10310fe7.md
+- id: src-14c2b7d9195c
+  title: "Resurgence of a multi\u2011stage AiTM phishing and BEC campaign abusing\
+    \ SharePoint\_ | Microsoft Security Blog"
+  url: https://www.microsoft.com/en-us/security/blog/2026/01/21/multistage-aitm-phishing-bec-campaign-abusing-sharepoint/
+  source_type: web
+  trust_tier: primary
+  tags:
+  - aitm
+  - phishing
+  - token-theft
+  - m365
+  status: approved
+  revisions:
+  - source_id: src-14c2b7d9195c
+    revision_id: src-14c2b7d9195c-40d26dbfacf2
+    url: https://www.microsoft.com/en-us/security/blog/2026/01/21/multistage-aitm-phishing-bec-campaign-abusing-sharepoint/
+    title: "Resurgence of a multi\u2011stage AiTM phishing and BEC campaign abusing\
+      \ SharePoint\_ | Microsoft Security Blog"
+    content_hash: 40d26dbfacf207e530d5c86fdc47318a1024779493ab186fd02d6dafba323de9
+    retrieved_at: '2026-04-28T07:45:00Z'
+    tags:
+    - aitm
+    - phishing
+    - token-theft
+    - m365
+    path: data/normalized/src-14c2b7d9195c/src-14c2b7d9195c-40d26dbfacf2.md
+- id: src-f395ccf74c78
+  title: Token theft playbook | Microsoft Learn
+  url: https://learn.microsoft.com/en-us/security/operations/token-theft-playbook
+  source_type: web
+  trust_tier: primary
+  tags:
+  - aitm
+  - phishing
+  - token-theft
+  - m365
+  status: approved
+  revisions:
+  - source_id: src-f395ccf74c78
+    revision_id: src-f395ccf74c78-5e4fea5726b3
+    url: https://learn.microsoft.com/en-us/security/operations/token-theft-playbook
+    title: Token theft playbook | Microsoft Learn
+    content_hash: 5e4fea5726b356c46e6dccd28e3f7b62fb9d9de806a02e2f7f037d7d4c5f15f9
+    retrieved_at: '2026-04-28T07:45:00Z'
+    tags:
+    - aitm
+    - phishing
+    - token-theft
+    - m365
+    path: data/normalized/src-f395ccf74c78/src-f395ccf74c78-5e4fea5726b3.md
+- id: src-1bfe6c016e5f
+  title: Detection and Mitigation of Illicit Consent Grant Attacks in Azure AD - Thomas
+    Naunheim
+  url: https://www.cloud-architekt.net/detection-and-mitigation-consent-grant-attacks-azuread/
+  source_type: web
+  trust_tier: secondary
+  tags:
+  - consent-phishing
+  - oauth
+  - azure
+  status: approved
+  revisions:
+  - source_id: src-1bfe6c016e5f
+    revision_id: src-1bfe6c016e5f-e374df8bdece
+    url: https://www.cloud-architekt.net/detection-and-mitigation-consent-grant-attacks-azuread/
+    title: Detection and Mitigation of Illicit Consent Grant Attacks in Azure AD -
+      Thomas Naunheim
+    content_hash: e374df8bdecee8a11234767840e8420d7835c5b642f82bd9db2d5eac1d073f2b
+    retrieved_at: '2026-04-28T07:45:01Z'
+    tags:
+    - consent-phishing
+    - oauth
+    - azure
+    path: data/normalized/src-1bfe6c016e5f/src-1bfe6c016e5f-e374df8bdece.md
+- id: src-b431cbb93746
+  title: 3 Recent OAuth TTPs + How to Detect Them with Entra ID Logs - Wiz
+  url: https://www.wiz.io/blog/recent-oauth-attacks-detection-strategies
+  source_type: web
+  trust_tier: secondary
+  tags:
+  - consent-phishing
+  - oauth
+  - azure
+  status: approved
+  revisions:
+  - source_id: src-b431cbb93746
+    revision_id: src-b431cbb93746-9fcf52129b04
+    url: https://www.wiz.io/blog/recent-oauth-attacks-detection-strategies
+    title: 3 Recent OAuth TTPs + How to Detect Them with Entra ID Logs - Wiz
+    content_hash: 9fcf52129b04e653cc02b9a948ae4709fbbd069ea1747b8df7ca443bf4eaff31
+    retrieved_at: '2026-04-28T07:45:02Z'
+    tags:
+    - consent-phishing
+    - oauth
+    - azure
+    path: data/normalized/src-b431cbb93746/src-b431cbb93746-9fcf52129b04.md

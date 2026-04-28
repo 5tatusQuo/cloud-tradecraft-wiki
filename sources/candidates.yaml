@@ -1,0 +1,327 @@
+candidates:
+- id: cand-a2992319701b
+  title: 'Token-Based Attacks: How Attackers Bypass MFA'
+  url: https://www.obsidiansecurity.com/blog/token-based-attacks-how-attackers-bypass-mfa
+  query_id: aitm-phishing
+  tags:
+  - aitm
+  - phishing
+  - token-theft
+  - m365
+  provider: tavily
+  score: 1.0
+  discovered_at: '2026-04-28T07:36:16Z'
+  rationale:
+  - topic-match:aitm,phishing,token-theft
+- id: cand-3c7a9c394d85
+  title: M365 Session Token Theft Detection | Blumira
+  url: https://www.blumira.com/blog/detecting-microsoft-365-session-token-theft-new-anomaly-detection-tool
+  query_id: aitm-phishing
+  tags:
+  - aitm
+  - phishing
+  - token-theft
+  - m365
+  provider: tavily
+  score: 1.0
+  discovered_at: '2026-04-28T07:36:16Z'
+  rationale:
+  - topic-match:aitm,token-theft,m365
+- id: cand-cee241b52836
+  title: 'Stop Adversary-in-the-Middle Attacks: Proven Response Tactic'
+  url: https://www.invictus-ir.com/news/responding-to-adversary-in-the-middle-attacks
+  query_id: aitm-phishing
+  tags:
+  - aitm
+  - phishing
+  - token-theft
+  - m365
+  provider: tavily
+  score: 0.9638
+  discovered_at: '2026-04-28T07:36:16Z'
+  rationale:
+  - topic-match:aitm,phishing,m365
+- id: cand-00d9886dedc4
+  title: 'Token Theft Playbook: Incident Response'
+  url: https://blog.cloudcapsule.io/blog/token-theft-playbook-incident-response
+  query_id: aitm-phishing
+  tags:
+  - aitm
+  - phishing
+  - token-theft
+  - m365
+  provider: tavily
+  score: 0.945
+  discovered_at: '2026-04-28T07:36:16Z'
+  rationale:
+  - topic-match:aitm,phishing,token-theft
+- id: cand-7e2c3172e74d
+  title: 'AitM phishing attacks against Microsoft 365: MFA bypasses, session hijacking,
+    and BEC'
+  url: https://www.threatlocker.com/blog/aitm-phishing-attacks-against-microsoft-365-mfa-bypasses-session-hijacking-and-bec
+  query_id: aitm-phishing
+  tags:
+  - aitm
+  - phishing
+  - token-theft
+  - m365
+  provider: tavily
+  score: 0.9133
+  discovered_at: '2026-04-28T07:36:16Z'
+  rationale:
+  - topic-match:aitm,phishing,token-theft
+- id: cand-38b3525eedd9
+  title: 'Evolving Threat: Microsoft AiTM Phishing Attacks | Proofpoint US'
+  url: https://www.proofpoint.com/us/blog/email-and-cloud-threats/aitm-phishing-attacks-evolving-threat-microsoft-365
+  query_id: aitm-phishing
+  tags:
+  - aitm
+  - phishing
+  - token-theft
+  - m365
+  provider: tavily
+  score: 1.0
+  discovered_at: '2026-04-28T07:36:16Z'
+  rationale:
+  - allowlisted-domain
+  - topic-match:aitm,phishing
+- id: cand-4b3eed38a8d8
+  title: 'AiTM Phishing: When MFA Is Not Enough for Microsoft 365'
+  url: https://www.spambrella.com/aitm-phishing-when-mfa-is-not-enough-for-microsoft-365/
+  query_id: aitm-phishing
+  tags:
+  - aitm
+  - phishing
+  - token-theft
+  - m365
+  provider: tavily
+  score: 0.8062
+  discovered_at: '2026-04-28T07:36:16Z'
+  rationale:
+  - topic-match:aitm,phishing
+- id: cand-c7780cb3848b
+  title: "\U0001F6A8 Attackers are now abusing OAuth redirection in Microsoft Entra\
+    \ ID to make phishing look more legitimate and harder to detect."
+  url: https://www.linkedin.com/posts/donald-elmazi-phd_microsoft-warns-of-oauth-phishing-campaign-activity-7435242967268773888-5Kz6
+  query_id: consent-phishing
+  tags:
+  - consent-phishing
+  - oauth
+  - azure
+  provider: tavily
+  score: 1.0
+  discovered_at: '2026-04-28T07:36:19Z'
+  rationale:
+  - topic-match:oauth
+- id: cand-cff318baa229
+  title: "Office 365 \u2013 malicious applications - Zolder"
+  url: https://zolder.io/blog/office-365-malicious-applications/
+  query_id: consent-phishing
+  tags:
+  - consent-phishing
+  - oauth
+  - azure
+  provider: tavily
+  score: 0.9118
+  discovered_at: '2026-04-28T07:36:19Z'
+  rationale:
+  - topic-match:azure
+- id: cand-0d4dbf9ee60f
+  title: Malicious OAuth application consent - Datadog Security Labs
+  url: https://securitylabs.datadoghq.com/cloud-security-atlas/attacks/malicious-oauth-application-consent/
+  query_id: consent-phishing
+  tags:
+  - consent-phishing
+  - oauth
+  - azure
+  provider: tavily
+  score: 0.8918
+  discovered_at: '2026-04-28T07:36:19Z'
+  rationale:
+  - topic-match:oauth,azure
+- id: cand-969be934e995
+  title: 'Detection: Azure AD OAuth Application Consent Granted By User | Splunk Security
+    Content'
+  url: https://research.splunk.com/cloud/10ec9031-015b-4617-b453-c0c1ab729007/
+  query_id: consent-phishing
+  tags:
+  - consent-phishing
+  - oauth
+  - azure
+  provider: tavily
+  score: 0.8536
+  discovered_at: '2026-04-28T07:36:19Z'
+  rationale:
+  - topic-match:oauth,azure
+- id: cand-9f5ff51ae642
+  title: "Consent Phishing in Azure \u2013 Part 1 \u2013 MWR CyberSec"
+  url: https://mwrcybersec.com/consent-phishing-in-azure-part-1
+  query_id: consent-phishing
+  tags:
+  - consent-phishing
+  - oauth
+  - azure
+  provider: tavily
+  score: 0.8172
+  discovered_at: '2026-04-28T07:36:19Z'
+  rationale:
+  - topic-match:consent-phishing,oauth,azure
+- id: cand-19b61871e2be
+  title: 'Stop OAuth Consent Phishing: App Governance for M365'
+  url: https://blog.sourcepass.com/sourcepass-blog/stop-oauth-consent-phishing-app-governance-for-m365
+  query_id: consent-phishing
+  tags:
+  - consent-phishing
+  - oauth
+  - azure
+  provider: tavily
+  score: 0.8042
+  discovered_at: '2026-04-28T07:36:19Z'
+  rationale:
+  - topic-match:consent-phishing,oauth
+- id: cand-b829389660ad
+  title: Understanding OAuth application attacks and defenses - Red Canary
+  url: https://redcanary.com/blog/threat-detection/oauth-app-attacks/
+  query_id: consent-phishing
+  tags:
+  - consent-phishing
+  - oauth
+  - azure
+  provider: tavily
+  score: 0.7115
+  discovered_at: '2026-04-28T07:36:19Z'
+  rationale:
+  - topic-match:oauth,azure
+- id: cand-365b8a173655
+  title: Business Email Compromise Detection
+  url: https://reliaquest.com/blog/business-email-compromise-detection/
+  query_id: inbox-rule-abuse
+  tags:
+  - bec
+  - inbox-rules
+  - exchange-online
+  provider: tavily
+  score: 1.0
+  discovered_at: '2026-04-28T07:36:23Z'
+  rationale:
+  - topic-match:bec
+- id: cand-41dae0349375
+  title: AiTM & BEC threat hunting with KQL
+  url: https://techcommunity.microsoft.com/blog/azuredataexplorer/aitm--bec-threat-hunting-with-kql/3885166
+  query_id: inbox-rule-abuse
+  tags:
+  - bec
+  - inbox-rules
+  - exchange-online
+  provider: tavily
+  score: 1.0
+  discovered_at: '2026-04-28T07:36:23Z'
+  rationale:
+  - allowlisted-domain
+  - topic-match:bec,exchange-online
+- id: cand-b50140259fdd
+  title: 'BEC-ware the Phish (part 3): Detect and Prevent Incidents in M365 | Pen
+    Test Partners'
+  url: https://www.pentestpartners.com/security-blog/bec-ware-the-phish-part-3-detect-and-prevent-incidents-in-m365/
+  query_id: inbox-rule-abuse
+  tags:
+  - bec
+  - inbox-rules
+  - exchange-online
+  provider: tavily
+  score: 0.8796
+  discovered_at: '2026-04-28T07:36:23Z'
+  rationale:
+  - topic-match:bec,inbox-rules
+- id: cand-004b59a5e70d
+  title: BEC-ware the phish (part 1). Investigating incidents in M365 | Pen Test Partners
+  url: https://www.pentestpartners.com/security-blog/bec-ware-the-phish-part-1-investigating-incidents-in-m365/
+  query_id: inbox-rule-abuse
+  tags:
+  - bec
+  - inbox-rules
+  - exchange-online
+  provider: tavily
+  score: 0.8485
+  discovered_at: '2026-04-28T07:36:23Z'
+  rationale:
+  - topic-match:bec,inbox-rules,exchange-online
+- id: cand-01497fe5702e
+  title: Investigating Mailbox Breaches with the Graph Activity Log
+  url: https://practical365.com/investigating-mailbox-breaches-with-the-graph-activity-log/
+  query_id: inbox-rule-abuse
+  tags:
+  - bec
+  - inbox-rules
+  - exchange-online
+  provider: tavily
+  score: 0.8386
+  discovered_at: '2026-04-28T07:36:23Z'
+  rationale:
+  - topic-match:bec,inbox-rules
+- id: cand-9f21da2c9a78
+  title: Malicious BEC Inbox Rule | Microsoft Sentinel Analytic Rules
+  url: https://analyticsrules.exchange/analyticrules/8ac77493-3cae-4840-8634-15fb23f8fb68/
+  query_id: inbox-rule-abuse
+  tags:
+  - bec
+  - inbox-rules
+  - exchange-online
+  provider: tavily
+  score: 0.8062
+  discovered_at: '2026-04-28T07:36:23Z'
+  rationale:
+  - topic-match:bec,inbox-rules
+- id: cand-85f2f39c5756
+  title: MDO Inbox Forwarding | KQL Search
+  url: https://kqlsearch.com/query/Mdo-inboxforwarding&clrxo6bsb00iumc0qjkg7hb3x
+  query_id: inbox-rule-abuse
+  tags:
+  - bec
+  - inbox-rules
+  - exchange-online
+  provider: tavily
+  score: 0.8048
+  discovered_at: '2026-04-28T07:36:23Z'
+  rationale:
+  - topic-match:exchange-online
+- id: cand-672f8131912b
+  title: How to hunt & defend against Business Email Compromise (BEC)
+  url: https://blog.nviso.eu/2025/03/21/how-to-hunt-defend-against-business-email-compromise-bec/
+  query_id: inbox-rule-abuse
+  tags:
+  - bec
+  - inbox-rules
+  - exchange-online
+  provider: tavily
+  score: 0.803
+  discovered_at: '2026-04-28T07:36:23Z'
+  rationale:
+  - topic-match:bec
+- id: cand-fc236ee5811d
+  title: Exposing and shutting down an inbox heist in action
+  url: https://redcanary.com/blog/threat-detection/inbox-heist/
+  query_id: inbox-rule-abuse
+  tags:
+  - bec
+  - inbox-rules
+  - exchange-online
+  provider: tavily
+  score: 0.717
+  discovered_at: '2026-04-28T07:36:23Z'
+  rationale:
+  - topic-match:exchange-online
+- id: cand-9b502e443a59
+  title: 'Investigating Business Email Compromise (BEC): A Practical Approach | Prophet
+    Security'
+  url: https://www.prophetsecurity.ai/blog/investigating-business-email-compromise-bec-a-practical-approach
+  query_id: inbox-rule-abuse
+  tags:
+  - bec
+  - inbox-rules
+  - exchange-online
+  provider: tavily
+  score: 0.6977
+  discovered_at: '2026-04-28T07:36:23Z'
+  rationale:
+  - topic-match:bec,inbox-rules

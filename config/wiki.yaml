@@ -1,0 +1,38 @@
+wiki:
+  title: Cloud Tradecraft Wiki
+  output_dir: wiki
+  normalized_dir: data/normalized
+  index_dir: data/index
+
+topics:
+  - id: aitm-phishing
+    title: AiTM Phishing
+    aliases: [adversary-in-the-middle, evilginx, token capture]
+  - id: token-theft
+    title: Token Theft
+    aliases: [refresh tokens, session theft, token replay]
+  - id: bec-forensics
+    title: BEC Forensics
+    aliases: [business email compromise, mailbox investigation]
+  - id: inbox-rule-abuse
+    title: Inbox Rule Abuse
+    aliases: [hidden rules, mailbox rules]
+  - id: federation-attacks
+    title: Federation Attacks
+    aliases: [saml, adfs, federated identity]
+  - id: consent-phishing
+    title: Consent Phishing
+    aliases: [oauth abuse, malicious app consent]
+
+compile:
+  provider: dry-run
+  model: unset
+  api_key_env: OPENAI_API_KEY
+  base_url: https://api.openai.com/v1
+  prompt_dir: prompts
+  require_citations: true
+
+validation:
+  require_front_matter: true
+  require_source_revisions: true
+  citation_pattern: "\\[src:[A-Za-z0-9_.:-]+\\]"

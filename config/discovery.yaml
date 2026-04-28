@@ -1,0 +1,38 @@
+providers:
+  tavily:
+    enabled: true
+    # Put the real key in config/discovery.local.yaml, which is gitignored.
+    api_key: null
+    api_key_env: TAVILY_API_KEY
+    max_results: 10
+    search_depth: advanced
+
+allow_domains:
+  - microsoft.com
+  - cisa.gov
+  - mandiant.com
+  - crowdstrike.com
+  - proofpoint.com
+  - github.com
+
+exclude_domains:
+  - pinterest.com
+  - medium.com
+
+scoring:
+  allow_domain_bonus: 0.35
+  freshness_bonus: 0.15
+  exact_topic_bonus: 0.25
+  duplicate_penalty: 0.4
+  minimum_review_score: 0.5
+
+queries:
+  - id: aitm-phishing
+    text: M365 AiTM phishing token theft incident report detection
+    tags: [aitm, phishing, token-theft, m365]
+  - id: consent-phishing
+    text: Azure consent phishing OAuth app abuse detection KQL
+    tags: [consent-phishing, oauth, azure]
+  - id: inbox-rule-abuse
+    text: Exchange Online inbox rule abuse BEC forensic detection KQL
+    tags: [bec, inbox-rules, exchange-online]
